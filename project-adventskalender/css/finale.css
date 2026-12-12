@@ -1,0 +1,150 @@
+.finale {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(900px 500px at 50% 30%, #1d2f4d 0%, transparent 65%),
+    linear-gradient(180deg, #060b14, #0a1220 60%, #05080f);
+}
+
+.finale[hidden] {
+  display: none;
+}
+
+/* --- Baum --- */
+.finale__tree {
+  position: relative;
+  width: min(320px, 60vw);
+  height: min(420px, 55vh);
+  margin-bottom: 2rem;
+}
+
+.finale__tree::before,
+.finale__tree::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 0 18px rgba(111, 207, 151, 0.35));
+}
+
+/* Untere Baumstufe */
+.finale__tree::before {
+  bottom: 12%;
+  width: 100%;
+  height: 52%;
+  background: #1c6b4a;
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+}
+
+/* Obere Baumstufe */
+.finale__tree::after {
+  bottom: 40%;
+  width: 74%;
+  height: 46%;
+  background: #23805a;
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+}
+
+.finale__trunk {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 12%;
+  height: 14%;
+  transform: translateX(-50%);
+  border-radius: 3px;
+  background: #4a3524;
+}
+
+.finale__star {
+  position: absolute;
+  top: 2%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  color: var(--gold-300);
+  text-shadow: 0 0 24px rgba(245, 215, 138, 0.9), 0 0 60px rgba(232, 182, 76, 0.6);
+  animation: star-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes star-pulse {
+  0%, 100% { opacity: 0.85; transform: translateX(-50%) scale(1); }
+  50% { opacity: 1; transform: translateX(-50%) scale(1.12); }
+}
+
+/* --- Kugeln --- */
+.finale__baubles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.finale__bauble {
+  position: absolute;
+  top: -8vh;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  animation: bauble-fall linear infinite;
+}
+
+.finale__bauble::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  width: 1px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+@keyframes bauble-fall {
+  from { transform: translateY(0) rotate(0deg); }
+  to { transform: translateY(115vh) rotate(360deg); }
+}
+
+/* --- Gruß --- */
+.finale__content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  justify-items: center;
+  gap: 1.25rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.finale__greeting {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 6vw, 3.4rem);
+  font-weight: 600;
+  color: var(--gold-300);
+  text-shadow: 0 0 30px rgba(232, 182, 76, 0.45);
+}
+
+.finale__subline {
+  margin: 0;
+  max-width: 34ch;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.finale__close {
+  margin-top: 0.5rem;
+}
+
+/* --- Reduzierte Bewegung: statisches Festbild --- */
+@media (prefers-reduced-motion: reduce) {
+  .finale__star {
+    animation: none;
+  }
+
+  .finale__baubles {
+    display: none;
+  }
+}

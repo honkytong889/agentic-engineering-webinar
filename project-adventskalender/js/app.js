@@ -6,6 +6,7 @@
   const calendarEl = document.getElementById("calendar");
   const errorEl = document.getElementById("error-banner");
   const resetButton = document.getElementById("reset-button");
+  const finaleButton = document.getElementById("finale-button");
   const taskDialog = document.getElementById("task-dialog");
   const confirmDialog = document.getElementById("confirm-dialog");
 
@@ -23,6 +24,7 @@
 
   function render() {
     renderCalendar(calendarEl, state, openDay);
+    finaleButton.hidden = !isDaySolved(BIG_DAY, state);
   }
 
   function focusNextPlayable() {
@@ -39,10 +41,10 @@
     }
     renderTaskDialog(day, question);
     taskDialog.showModal();
-    // Fokus auf die erste Antwort setzen, damit Tastaturnutzung direkt greift.
-    const firstOption = taskDialog.querySelector(".option");
-    if (firstOption) {
-      firstOption.focus();
+    // Fokus auf das erste Bedienelement setzen, damit Tastaturnutzung direkt greift.
+    const firstControl = taskDialog.querySelector(".option, .text-input, .speedclick-item");
+    if (firstControl) {
+      firstControl.focus();
     }
   }
 
@@ -71,7 +73,7 @@
       function (solved) {
         if (solved) {
           markSolved(day);
-          showReward(body, gameSlot, question.reward);
+          showReward(body, gameSlot, question.reward, day);
         } else {
           feedback.textContent = "Noch nicht ganz — versuch es noch einmal.";
           feedback.classList.add("feedback--wrong");
@@ -91,7 +93,7 @@
     taskDialog.appendChild(body);
   }
 
-  function showReward(body, gameSlot, rewardText) {
+  function showReward(body, gameSlot, rewardText, day) {
     gameSlot.hidden = true;
 
     const reward = document.createElement("div");
@@ -112,6 +114,12 @@
     next.textContent = "Weiter";
     next.addEventListener("click", function () {
       taskDialog.close();
+      if (day === BIG_DAY) {
+        window.setTimeout(function () {
+          openFinale(focusNextPlayable);
+        }, 120);
+        return;
+      }
       // <dialog> stellt den Fokus beim Schließen selbst wieder her — das würde
       // unseren Fokus überschreiben, daher erst danach setzen.
       window.setTimeout(focusNextPlayable, 50);
@@ -184,6 +192,18 @@
   }
 
   resetButton.addEventListener("click", openResetConfirm);
+
+  finaleButton.addEventListener("click", function () {
+    openFinale(focusNextPlayable);
+  });
+
+  // Laufende Timer (z. B. speedclick) aufräumen, wenn der Dialog schließt.
+  taskDialog.addEventListener("close", function () {
+    const game = taskDialog.querySelector(".game");
+    if (game) {
+      game.dispatchEvent(new Event("game:dispose"));
+    }
+  });
 
   loadQuestions()
     .then(function (questions) {

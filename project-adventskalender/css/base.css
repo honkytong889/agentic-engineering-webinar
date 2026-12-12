@@ -93,6 +93,11 @@ body {
   color: var(--muted);
 }
 
+.finale-button {
+  margin-top: 0.75rem;
+  color: var(--gold-300);
+}
+
 .site-main {
   position: relative;
   z-index: 1;

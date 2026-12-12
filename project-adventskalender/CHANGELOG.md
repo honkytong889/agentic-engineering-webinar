@@ -1,5 +1,13 @@
 # Changelog
 
+## [2026-12-12] Epic 2 — Datums-Logik, Mini-Games & Finale
+
+- Datums-Freischaltung per `DATE_LOCK_ENABLED` aktivierbar: nur Türchen bis heute offen, verpasste Tage der Reihe nach nachholbar
+- Neue Aufgabentypen: Texteingabe (mit Toleranz für Groß-/Kleinschreibung, Umlaute und Leerzeichen) und Sterne-Reihenfolge-Spiel mit 20-Sekunden-Limit
+- Großes weihnachtliches Finale nach Türchen 24: leuchtender Baum, fallende Kugeln, „Frohe Weihnachten"
+- Finale jederzeit über „Finale nochmal ansehen" im Kopfbereich erreichbar
+- Alle Animationen respektieren die Systemeinstellung für reduzierte Bewegung
+
 ## [2026-12-12] Epic 1 — Kalender & Quiz-Kern
 
 - Adventskalender mit 24 Türchen in unregelmäßigem Raster, Türchen 24 als größte Kachel
