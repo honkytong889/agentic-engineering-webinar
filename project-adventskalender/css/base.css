@@ -1,0 +1,155 @@
+:root {
+  --night-900: #070d18;
+  --night-800: #0b1220;
+  --night-700: #101a2e;
+  --night-600: #16233a;
+  --gold-500: #e8b64c;
+  --gold-300: #f5d78a;
+  --text: #eef2f8;
+  --muted: #9fb0c8;
+  --ok: #6fcf97;
+  --danger: #ef8a8a;
+  --radius: 14px;
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #1b2b47 0%, transparent 60%),
+    linear-gradient(180deg, var(--night-800), var(--night-900));
+}
+
+/* Dezenter CSS-Schneefall, rein dekorativ. */
+.snow {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.snow::before,
+.snow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.55) 1.5px, transparent 1.6px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.3) 1px, transparent 1.1px);
+  background-size: 120px 120px, 80px 80px;
+  background-position: 0 0, 40px 60px;
+  animation: snowfall 18s linear infinite;
+}
+
+.snow::after {
+  opacity: 0.6;
+  animation-duration: 26s;
+}
+
+@keyframes snowfall {
+  from {
+    background-position: 0 0, 40px 60px;
+  }
+  to {
+    background-position: 0 120px, 40px 140px;
+  }
+}
+
+.site-header {
+  position: relative;
+  z-index: 1;
+  padding: 2.5rem 1rem 1.5rem;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--gold-300);
+}
+
+.subtitle {
+  margin: 0.4rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.site-main {
+  position: relative;
+  z-index: 1;
+  width: min(1100px, 100% - 2rem);
+  margin: 0 auto;
+  padding-bottom: 2rem;
+}
+
+.site-footer {
+  position: relative;
+  z-index: 1;
+  padding: 1rem 1rem 2.5rem;
+  text-align: center;
+}
+
+.link-button {
+  padding: 0.35rem 0.5rem;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  color: var(--gold-300);
+}
+
+.link-button:focus-visible {
+  outline: 3px solid var(--gold-300);
+  outline-offset: 3px;
+}
+
+.error-banner {
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid rgba(239, 138, 138, 0.5);
+  border-radius: var(--radius);
+  background: rgba(239, 138, 138, 0.1);
+  color: var(--danger);
+  line-height: 1.5;
+}
+
+.error-banner code {
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.9em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow::before,
+  .snow::after {
+    animation: none;
+  }
+}

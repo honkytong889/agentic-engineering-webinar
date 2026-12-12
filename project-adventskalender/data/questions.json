@@ -1,0 +1,193 @@
+[
+  {
+    "day": 1,
+    "type": "mc",
+    "question": "Welche Pflanze küsst man sich traditionell unter ihr?",
+    "options": ["Tanne", "Mistelzweig", "Stechpalme", "Efeu"],
+    "correctIndex": 1,
+    "reward": "🎁 Türchen 1 geschafft!"
+  },
+  {
+    "day": 2,
+    "type": "mc",
+    "question": "An welchem Datum wird Heiligabend gefeiert?",
+    "options": ["23. Dezember", "24. Dezember", "25. Dezember", "26. Dezember"],
+    "correctIndex": 1,
+    "reward": "🕯️ Ein Licht für dich!"
+  },
+  {
+    "day": 3,
+    "type": "mc",
+    "question": "Wie viele Kerzen brennen am vierten Advent auf dem Kranz?",
+    "options": ["Eine", "Zwei", "Drei", "Vier"],
+    "correctIndex": 3,
+    "reward": "🕯️🕯️🕯️🕯️"
+  },
+  {
+    "day": 4,
+    "type": "mc",
+    "question": "Welches Tier zieht den Schlitten des Weihnachtsmanns?",
+    "options": ["Pferde", "Rentiere", "Elche", "Hunde"],
+    "correctIndex": 1,
+    "reward": "🦌 Hohoho!"
+  },
+  {
+    "day": 5,
+    "type": "mc",
+    "question": "Aus welchem Land stammt der Brauch des Weihnachtsbaums in seiner heutigen Form?",
+    "options": ["Norwegen", "Deutschland", "England", "Österreich"],
+    "correctIndex": 1,
+    "reward": "🎄 Wurzeln geschlagen!"
+  },
+  {
+    "day": 6,
+    "type": "mc",
+    "question": "Was bringt der Nikolaus traditionell in die Stiefel?",
+    "options": ["Nur Kohle", "Süßigkeiten und kleine Geschenke", "Blumen", "Bücher"],
+    "correctIndex": 1,
+    "reward": "🥾 Süß gefüllt!"
+  },
+  {
+    "day": 7,
+    "type": "mc",
+    "question": "Welche Farbe hat der klassische Weihnachtsmann-Anzug?",
+    "options": ["Blau", "Grün", "Rot", "Braun"],
+    "correctIndex": 2,
+    "reward": "🧑‍🎄 Rot steht ihm!"
+  },
+  {
+    "day": 8,
+    "type": "mc",
+    "question": "Wie heißt der traditionelle Weihnachtskuchen aus Dresden?",
+    "options": ["Stollen", "Panettone", "Gingerbread", "Bûche"],
+    "correctIndex": 0,
+    "reward": "🍰 Lecker!"
+  },
+  {
+    "day": 9,
+    "type": "mc",
+    "question": "Welches Gewürz gehört NICHT typischerweise in Lebkuchen?",
+    "options": ["Zimt", "Nelken", "Kardamom", "Kurkuma"],
+    "correctIndex": 3,
+    "reward": "🍪 Gewürfelt!"
+  },
+  {
+    "day": 10,
+    "type": "mc",
+    "question": "Wie viele Rentiere ziehen den Schlitten des Weihnachtsmanns traditionell?",
+    "options": ["Vier", "Sechs", "Acht", "Zehn"],
+    "correctIndex": 2,
+    "reward": "🦌🦌🦌"
+  },
+  {
+    "day": 11,
+    "type": "mc",
+    "question": "Welcher Tag folgt direkt auf den 1. Weihnachtstag?",
+    "options": ["Silvester", "2. Weihnachtstag", "Dreikönigstag", "Nikolaus"],
+    "correctIndex": 1,
+    "reward": "🎉 Weiter geht's!"
+  },
+  {
+    "day": 12,
+    "type": "mc",
+    "question": "Was hängt man traditionell an den Weihnachtsbaum?",
+    "options": ["Kürbisse", "Kugeln und Lametta", "Ostereier", "Sonnenblumen"],
+    "correctIndex": 1,
+    "reward": "🔮 Glänzend!"
+  },
+  {
+    "day": 13,
+    "type": "mc",
+    "question": "In welchem Jahr entstand das Weihnachtslied „Stille Nacht, heilige Nacht“?",
+    "options": ["1718", "1818", "1918", "1958"],
+    "correctIndex": 1,
+    "reward": "🎵 Sing mit!"
+  },
+  {
+    "day": 14,
+    "type": "mc",
+    "question": "Wie heißt der Brauch, am 6. Januar die Häuser zu segnen?",
+    "options": ["Sternsingen", "Krampuslauf", "Räuchern", "Christbaumloben"],
+    "correctIndex": 0,
+    "reward": "⭐ Sternenglanz!"
+  },
+  {
+    "day": 15,
+    "type": "mc",
+    "question": "Welche Nuss wird traditionell in der Weihnachtszeit geknackt?",
+    "options": ["Erdnuss", "Walnuss", "Kokosnuss", "Muskatnuss"],
+    "correctIndex": 1,
+    "reward": "🌰 Knack!"
+  },
+  {
+    "day": 16,
+    "type": "mc",
+    "question": "Welche Farbe hat der traditionelle Adventskranz?",
+    "options": ["Rot", "Grün", "Gold", "Weiß"],
+    "correctIndex": 1,
+    "reward": "🌿 Immergrün!"
+  },
+  {
+    "day": 17,
+    "type": "mc",
+    "question": "Wie heißt die Stadt, in der Jesus der Überlieferung nach geboren wurde?",
+    "options": ["Nazareth", "Jerusalem", "Bethlehem", "Galiläa"],
+    "correctIndex": 2,
+    "reward": "🌟 Ein Stern leuchtet!"
+  },
+  {
+    "day": 18,
+    "type": "mc",
+    "question": "Was ist ein „Gänsebraten“ typischerweise?",
+    "options": ["Ein Weihnachtsessen", "Ein Getränk", "Ein Lied", "Ein Spiel"],
+    "correctIndex": 0,
+    "reward": "🍗 Festtagsschmaus!"
+  },
+  {
+    "day": 19,
+    "type": "mc",
+    "question": "Welches Tier ist das traditionelle Weihnachtstier in Skandinavien?",
+    "options": ["Der Bär", "Der Ziegenbock", "Der Wolf", "Der Fuchs"],
+    "correctIndex": 1,
+    "reward": "🐐 Skål!"
+  },
+  {
+    "day": 20,
+    "type": "mc",
+    "question": "Wie viele Tage hat der Advent maximal?",
+    "options": ["21", "24", "28", "31"],
+    "correctIndex": 1,
+    "reward": "📅 Fast da!"
+  },
+  {
+    "day": 21,
+    "type": "mc",
+    "question": "Welches Getränk wird traditionell in der Weihnachtszeit warm getrunken?",
+    "options": ["Limonade", "Glühwein", "Eistee", "Milchshake"],
+    "correctIndex": 1,
+    "reward": "☕ Wohlig warm!"
+  },
+  {
+    "day": 22,
+    "type": "mc",
+    "question": "Was bedeutet das Wort „Advent“ übersetzt?",
+    "options": ["Ankunft", "Abschied", "Ernte", "Wintersonne"],
+    "correctIndex": 0,
+    "reward": "🕊️ Angekommen!"
+  },
+  {
+    "day": 23,
+    "type": "mc",
+    "question": "Welcher Stern steht traditionell an der Spitze des Weihnachtsbaums?",
+    "options": ["Der Abendstern", "Der Morgenstern", "Der Weihnachtsstern", "Der Polarstern"],
+    "correctIndex": 2,
+    "reward": "⭐ Nur noch ein Türchen!"
+  },
+  {
+    "day": 24,
+    "type": "mc",
+    "question": "Was feiern wir an Weihnachten?",
+    "options": ["Die Wintersonnenwende", "Die Geburt Jesu Christi", "Den Jahreswechsel", "Das Erntedankfest"],
+    "correctIndex": 1,
+    "reward": "🎄 Frohe Weihnachten!"  }
+]
