@@ -33,11 +33,10 @@
   },
   {
     "day": 5,
-    "type": "mc",
-    "question": "Aus welchem Land stammt der Brauch des Weihnachtsbaums in seiner heutigen Form?",
-    "options": ["Norwegen", "Deutschland", "England", "Österreich"],
-    "correctIndex": 1,
-    "reward": "🎄 Wurzeln geschlagen!"
+    "type": "text",
+    "question": "Wie heißt der traditionelle Weihnachtskuchen aus Dresden?",
+    "answers": ["stollen", "christstollen", "dresdner stollen", "striezel"],
+    "reward": "🍰 Lecker!"
   },
   {
     "day": 6,
@@ -57,22 +56,13 @@
   },
   {
     "day": 8,
-    "type": "mc",
-    "question": "Wie heißt der traditionelle Weihnachtskuchen aus Dresden?",
-    "options": ["Stollen", "Panettone", "Gingerbread", "Bûche"],
-    "correctIndex": 0,
-    "reward": "🍰 Lecker!"
-  },
-  {
-    "day": 9,
-    "type": "mc",
-    "question": "Welches Gewürz gehört NICHT typischerweise in Lebkuchen?",
-    "options": ["Zimt", "Nelken", "Kardamom", "Kurkuma"],
-    "correctIndex": 3,
+    "type": "text",
+    "question": "Welches Gewürz gibt dem Lebkuchen seinen typischen Geschmack?",
+    "answers": ["zimt", "cinnamon"],
     "reward": "🍪 Gewürfelt!"
   },
   {
-    "day": 10,
+    "day": 9,
     "type": "mc",
     "question": "Wie viele Rentiere ziehen den Schlitten des Weihnachtsmanns traditionell?",
     "options": ["Vier", "Sechs", "Acht", "Zehn"],
@@ -80,7 +70,7 @@
     "reward": "🦌🦌🦌"
   },
   {
-    "day": 11,
+    "day": 10,
     "type": "mc",
     "question": "Welcher Tag folgt direkt auf den 1. Weihnachtstag?",
     "options": ["Silvester", "2. Weihnachtstag", "Dreikönigstag", "Nikolaus"],
@@ -88,12 +78,20 @@
     "reward": "🎉 Weiter geht's!"
   },
   {
-    "day": 12,
+    "day": 11,
     "type": "mc",
     "question": "Was hängt man traditionell an den Weihnachtsbaum?",
     "options": ["Kürbisse", "Kugeln und Lametta", "Ostereier", "Sonnenblumen"],
     "correctIndex": 1,
     "reward": "🔮 Glänzend!"
+  },
+  {
+    "day": 12,
+    "type": "speedclick",
+    "question": "Klicke die Sterne in aufsteigender Reihenfolge an!",
+    "sequence": ["1", "2", "3", "4", "5"],
+    "timeLimitMs": 20000,
+    "reward": "⭐ Sternenklar!"
   },
   {
     "day": 13,
@@ -113,10 +111,9 @@
   },
   {
     "day": 15,
-    "type": "mc",
+    "type": "text",
     "question": "Welche Nuss wird traditionell in der Weihnachtszeit geknackt?",
-    "options": ["Erdnuss", "Walnuss", "Kokosnuss", "Muskatnuss"],
-    "correctIndex": 1,
+    "answers": ["walnuss", "walnusse", "walnüsse"],
     "reward": "🌰 Knack!"
   },
   {
@@ -137,11 +134,10 @@
   },
   {
     "day": 18,
-    "type": "mc",
-    "question": "Was ist ein „Gänsebraten“ typischerweise?",
-    "options": ["Ein Weihnachtsessen", "Ein Getränk", "Ein Lied", "Ein Spiel"],
-    "correctIndex": 0,
-    "reward": "🍗 Festtagsschmaus!"
+    "type": "text",
+    "question": "Wie heißt das Fest am 6. Dezember, an dem die Stiefel gefüllt werden?",
+    "answers": ["nikolaus", "nikolaustag", "sankt nikolaus"],
+    "reward": "🥾 Festlich gefüllt!"
   },
   {
     "day": 19,
@@ -153,11 +149,11 @@
   },
   {
     "day": 20,
-    "type": "mc",
-    "question": "Wie viele Tage hat der Advent maximal?",
-    "options": ["21", "24", "28", "31"],
-    "correctIndex": 1,
-    "reward": "📅 Fast da!"
+    "type": "speedclick",
+    "question": "Klicke die Glocken in aufsteigender Reihenfolge an!",
+    "sequence": ["1", "2", "3", "4", "5"],
+    "timeLimitMs": 20000,
+    "reward": "🔔 Bimmelbammel!"
   },
   {
     "day": 21,
@@ -169,19 +165,17 @@
   },
   {
     "day": 22,
-    "type": "mc",
+    "type": "text",
     "question": "Was bedeutet das Wort „Advent“ übersetzt?",
-    "options": ["Ankunft", "Abschied", "Ernte", "Wintersonne"],
-    "correctIndex": 0,
+    "answers": ["ankunft", "die ankunft"],
     "reward": "🕊️ Angekommen!"
   },
   {
     "day": 23,
-    "type": "mc",
-    "question": "Welcher Stern steht traditionell an der Spitze des Weihnachtsbaums?",
-    "options": ["Der Abendstern", "Der Morgenstern", "Der Weihnachtsstern", "Der Polarstern"],
-    "correctIndex": 2,
-    "reward": "⭐ Nur noch ein Türchen!"
+    "type": "text",
+    "question": "Welcher Baum ist der klassische Weihnachtsbaum?",
+    "answers": ["tanne", "fichte", "tannenbaum", "nadelbaum"],
+    "reward": "🌲 Fast geschafft!"
   },
   {
     "day": 24,
@@ -189,5 +183,6 @@
     "question": "Was feiern wir an Weihnachten?",
     "options": ["Die Wintersonnenwende", "Die Geburt Jesu Christi", "Den Jahreswechsel", "Das Erntedankfest"],
     "correctIndex": 1,
-    "reward": "🎄 Frohe Weihnachten!"  }
+    "reward": "🎄 Frohe Weihnachten!"
+  }
 ]
