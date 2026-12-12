@@ -4,7 +4,9 @@
   position: relative;
   z-index: 1;
   width: 100%;
-  height: 110px;
+  /* Höhe folgt der Bildbreite (Seitenverhältnis 1787:806), damit nichts
+     abgeschnitten wird. */
+  height: clamp(100px, 13.6vw, 160px);
   margin-top: 1.5rem;
   overflow: hidden;
   pointer-events: none;
@@ -34,7 +36,7 @@
 
 @media (max-width: 640px) {
   .sleigh-track {
-    height: 80px;
+    height: 96px;
   }
 
   .sleigh {
