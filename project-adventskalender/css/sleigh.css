@@ -1,0 +1,50 @@
+/* Dekorative Schlittenfahrt unterhalb des Kalenders. */
+
+.sleigh-track {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 110px;
+  margin-top: 1.5rem;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sleigh {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: clamp(220px, 30vw, 340px);
+  height: auto;
+  /* Die Silhouette ist schwarz — auf dem dunklen Hintergrund invertieren. */
+  filter: invert(1) brightness(1.6) sepia(0.35) saturate(1.6) hue-rotate(350deg);
+  opacity: 0.85;
+  animation: sleigh-ride 26s linear infinite;
+  will-change: transform;
+}
+
+@keyframes sleigh-ride {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(calc(100vw + 10%));
+  }
+}
+
+@media (max-width: 640px) {
+  .sleigh-track {
+    height: 80px;
+  }
+
+  .sleigh {
+    width: 200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sleigh {
+    animation: none;
+    transform: translateX(8vw);
+  }
+}

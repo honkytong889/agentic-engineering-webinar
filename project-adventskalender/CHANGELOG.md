@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026-12-12] Deko — Schlittenfahrt im Footer
+
+- Weihnachtsmann mit Rentierschlitten fährt als Endlos-Animation unterhalb des Kalenders von links nach rechts
+- Rein dekorativ, für Screenreader ausgeblendet, respektiert reduzierte Bewegung
+
 ## [2026-12-12] Epic 2 — Datums-Logik, Mini-Games & Finale
 
 - Datums-Freischaltung per `DATE_LOCK_ENABLED` aktivierbar: nur Türchen bis heute offen, verpasste Tage der Reihe nach nachholbar
