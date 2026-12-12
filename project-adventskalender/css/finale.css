@@ -136,6 +136,8 @@
 
 .finale__close {
   margin-top: 0.5rem;
+  /* .primary-button setzt justify-self: start — hier bewusst mittig. */
+  justify-self: center;
 }
 
 /* --- Reduzierte Bewegung: statisches Festbild --- */
